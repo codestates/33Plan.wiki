@@ -2,7 +2,7 @@
 
 ### 메인 페이지 & 테스트 페이지
 
-![main&test](https://user-images.githubusercontent.com/89354370/156387512-4355c50d-7f46-43f2-96bc-08fbb848785b.png)
+<img src='https://user-images.githubusercontent.com/89354370/156387512-4355c50d-7f46-43f2-96bc-08fbb848785b.png' alt='main&test' height=1000px width=800px /> 
 
 ### 플래너 & 마이페이지
 
