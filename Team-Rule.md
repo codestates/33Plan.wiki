@@ -1,19 +1,34 @@
 # 팀규칙
 
-- 정해진 스케줄 지키기
-  - 스케줄은 일주일 단위로 재설정
-  - 9시부터 18시, 20시부터 22시(Optional, 당일 태스크 수행하지 못한 경우 필수)
-- 에러 핸들링 이슈카드 작성하기
-  - 개발 중 사소한 에러라도 이슈카드를 사용해서 에러에 대한내용 올리기
-  - 에러 해결이 됐다면 라벨에 Completed 그렇지 않다면 In Progress 라벨 붙이기
-- 각자 할당된 작업 시간 초과시 팀별 회의를 거쳐 전체 회의에서 같이 하기
-  - 비판적으로 사고하되 비난하는 말은 하지 말기(감정주의!)
-- Dev-Log(Optional)
-  - 대충적지 않기
-  - 오늘 뭐했는지 내일 할일은 무엇인지 다른 사람들도 알아볼 수 있게 적기
+- 정해진 스케줄 잘 지키기
+
+  | Time | Work |
+  | --- | --- |
+  | 9:00 ~ 9:30 | 회의 및 Ice Breaking |
+  | 9:30 ~ 12:00 | Task 진행 |
+  | 12:00 ~ 13:00 | 점심 시간 |
+  | 13:00 ~ 17:00 | Task 진행 |
+  | 17:00 ~ 18:00 | 코드 리뷰 및 merge |
+  | 18:00 ~ 20:00 | 저녁 시간 |
+  | 20:00 ~ 22:00 | - DevLog or Error Handling 작성 <br> - (Optional) 태스크 추가 진행 |
+
+- 각자 할당한 Task가 완료 후, 가능하면 다른 팀원의 태스크에도 도움을 줄 수 있게 노력하기
+
+- 휴식 시간
+  - Task 진행 시간 30분마다 휴식시간 5분 누적
+  - 누적된 휴식시간 동안은 자율로 휴식
+  
+- DevLog & Error Handling
+  - DevLog
+    - 오늘 뭐했는지 내일 할일은 무엇인지 다른 사람들도 알아볼 수 있게 적기
+    - 간단하게 작성해도 되나, 정해진 카테고리에 맞춰서 되도록이면 내용을 채울 것
+  - Error
+    - 에러 해결이 됐다면 라벨에 Completed 그렇지 않다면 In Progress 라벨 붙이기
+    - 다른 팀원이 봐도 상황 파악, 핸들링한 방법에 대해 인지할 수 있게 작성하기
 
 # Lint(코드작성) 및 네이밍 규칙
 
+- **Prettier** Extension을 기준으로 작업
 - space는 두 칸
 - `var`는 사용하지 않기
 - 키워드 다음엔 스페이스 한 칸
@@ -21,7 +36,6 @@
 - 괄호 및 줄 띄움 등은 merge 시 다같이 보면서 진행  
   
   > [https://standardjs.com/rules.html](https://standardjs.com/rules.html) 참조
-
 
 - **네이밍 규칙**  
   - 변수명  
@@ -33,23 +47,38 @@
 
 # 커밋 메시지 규칙
 
-- Pascal Case, 띄어쓰기 - 언더바(_)
-- `Front_[Feature]_[Task]_(회차 or 최종)`
-    
-    `ex) Front_기능구현_수정_최종본`
-    
-- `Back_[Feature]_[Task]_(회차 or 최종)`
+- Pascal Case, 띄어쓰기 허용
+- 포지션, Tag 내용에 맞추고 Task 부분은 간단명료하게 작성
+  - 예시 : `[Front]_(Tag)_Task(내용)`
+- Tag  
+
+  | 태그이름 | 설명 |
+  | --- | --- |
+  | Feat | 새로운 기능을 추가할 경우 |
+  | Fix | 버그를 고친 경우 |
+  | HotFix | 급하게 치명적인 버그를 고치는 경우 |
+  | Refact | 코드 리팩토링 |
+  | Comment | 필요한 주석 추가 및 변경 |
+  | Docs | 문서를 수정한 경우 |
+  | Env | 환경 설정 관련 (패키지, 모듈 수정) |
+  | Rename | 파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우 |
+  | Remove | 파일 혹은 폴더를 삭제하는 작업만 수행한 경우 |
+  |  |  |
 
 # 브랜치 이름 형식
-|종류|사용패턴|특징|
-|------|---|---|
-|main|main|가장 최신의 배포된 버전|
-|dev|dev|
-|feature|feature|
-|hotfix|hotfix|
 
-# PR 규칙
-<pre>[Client / Server / Common] Add / Delete / Update 추가/수정된 기능 feature  </pre>
+  |종류|사용패턴|특징|
+  |------|---|---|
+  |main|main|가장 최신의 배포된 버전|
+  |dev|dev|
+  |feature|feature|
+  |hotfix|hotfix|
+
+# PR 규칙  
+
+> ***2022-03-02 기준 PR 템플릿 추가했으니 템플릿에 맞게 작성할 것!***
+
+<pre>[Front / Back / Common] feature </pre>
 
 <pre><code>### PR 타입
 - [ ] 기능 추가
@@ -64,15 +93,7 @@
 
 </pre>
 
-# node & npm 및 스택 버전 통일
+# node & npm 버전 통일
 - Node v16.14.0
-- NPM v8.
-- express v4.17.2
-- sequelize v6.12.4
-- sequelize-cli v6.3.0
-- jsonwebtoken v8.5.1
-- mysql v2.18.1
-- mysql2 v2.3.3
-- react-router-dom v6.2.1
-- axios v0.24.0
-- styled-component v2.8.0
+- NPM v8.3.1
+- 나머지 필요한 스택은 Package 업데이트 상태에서 설치되는 최신 버전으로 유지
