@@ -5,11 +5,11 @@
 - 기획
   - [Requirements](https://github.com/codestates/33Plan/wiki/Requirements)
   - [DB schema](https://github.com/codestates/33Plan/wiki/DB-Schema)
-  - [Prototype]()
   - [Wireframe](https://github.com/codestates/33Plan/wiki/Wireframe)
-  - [Final App View]()
   - [API Documents](https://github.com/codestates/33Plan/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/33Plan/wiki/Flow-Chart)
   - [Architecture](https://github.com/codestates/33Plan/wiki/Architecture-Diagram)
-
-- [기술 레퍼런스]()
+- 미완성
+  - [Prototype]() 
+  - [Final App View]()
+  - [기술 레퍼런스]()
