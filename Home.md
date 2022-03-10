@@ -1,6 +1,7 @@
 # 프로젝트 소개:  
 ## Logo  
-[33Plan Logo]()
+
+![33PlanLogo](https://user-images.githubusercontent.com/89354370/157713511-ed559862-cd56-4431-982a-1684b291b070.png)
 
 ## 📘 Description
 
