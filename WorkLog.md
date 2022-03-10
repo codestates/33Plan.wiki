@@ -15,7 +15,6 @@
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>아이디어 기획</li>
       <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
       <li>프로젝트 배포 관리</li>
       <li>Github Project Board 관리</li>
@@ -28,6 +27,7 @@
       <li>로그인 기능</li>
       <li>회원가입 기능</li>
       <li>로그아웃 기능</li>
+      <li>회원정보 수정 기능</li>
     </ul>
   </li>  
 </ul>
