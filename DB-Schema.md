@@ -1,3 +1,3 @@
 # DB Schema
 
-![33Plan Schema](https://user-images.githubusercontent.com/89354370/156868930-95f4236d-73b0-4faf-b9d2-48efa440f6ac.png)
+![33Plan](https://user-images.githubusercontent.com/89354370/157596711-80cd51a6-40ca-45d9-bd5a-a5629c9b47a2.png)
