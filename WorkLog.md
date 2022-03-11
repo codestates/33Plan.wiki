@@ -48,11 +48,15 @@
   <li>Stack</li>
 <p>JavaScript,CSS,React, React Router, React-Hooks, Axios </p>
   <li><span>Contributions</span>
+   <li><span>Contributions</span>
     <ul>
-      <li> 클라이언트 사이드(회원가입,로그인,mypage,메인페이지,Nav-bar,Footer,UX/UI)</li>
-      <li> 메타인지 테스트 구현(메타인지 퀴즈 화면, 정답 입력 기능, 결과 확인 기능)</li>
-      <li> Config(로그인,로그아웃,회원가입,회원정보수정 기능)</li>
-      <li> 반응형 웹페이지 구현(모바일 버젼) </li>
+      <li>
+    <strong>Front</strong>
+    <ul>
+      <li>로그인,회원가입,유저정보수정,로그아웃 UX/UI, 기능구현</li>
+      <li>반응형 웹페이지 기능(모바일버젼)</li>
+      <li>메타테스트 기능 구현</li>
+      </li>
     </ul>
 </ul>
 </details>
