@@ -46,14 +46,12 @@
 <a href=https://github.com/sud665><img src=https://img.shields.io/badge/Github-sud665-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position: Front-End</li>
   <li>Stack</li>
-<p>JavaScript, React, React Router, React-Hooks, Axios, Styled-Component, AWS S3, AWS CloudFront</p>
+<p>JavaScript,CSS,React, React Router, React-Hooks, Axios </p>
   <li><span>Contributions</span>
     <ul>
-      <li> 클라이언트 사이드(friend list, config, social login, UI/UX)</li>
-      <li> Friend List(친구리스트 페이지, 친구 찾기 페이지, 친구 찾기 기능, 팔로우 기능, 언팔로우 기능, 친구 스토리보드 관람 기능)</li>
-      <li> Config(프로필 표시, 유저 이름 변경 기능, 상태 메세지 변경 기능, 앱 정보 표시, how to use, team 소개, 로그아웃)</li>
-      <li> Firebase-Auth Social Login(구글 로그인, 페이스북 로그인)</li>
-      <li> 앱 전체 UI/UX 디자인</li>
+      <li> 클라이언트 사이드(회원가입,로그인,mypage,메인페이지 기능구현)</li>
+      <li> 메타인지 테스트 구현(메타인지 퀴즈 화면, 정답 입력 기능, 결과 확인 기능)</li>
+      <li> 반응형 웹페이지 구현(모바일 버젼) </li>
     </ul>
 </ul>
 </details>
