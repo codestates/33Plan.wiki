@@ -98,21 +98,12 @@
     <strong>Front</strong>
     <ul>
       <li>와이어 프레임 제작</li>
-      <li>Signin (non-social login)</li>
-      <li>Signup screen</li>
-      <li>Custom component
-        <ul>
-          <li> 표시되는 메세지와 클릭시 실행되는 함수 props 로 받는 컴퍼넌트</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <strong>유저 프로필</strong>
-    <ul>
-      <li>유저 사진, 이메일과 상태 메세지 표시</li>
-      <li>상태 메세지 업데이트 모달</li>
-      <li>유저 프로필 사진 업데이트</li>
+      <li>UI/UX 디자인</li>
+      <li>플래너 기능</li>
+      <ul>
+        <li>오늘 할일 작성 및 리스트 출력 기능 구현</li>
+        <li>작성된 플랜에 버튼(success/effort/fail) 구현 및 클릭 시 카운트 수 출력(1일/ 전체기간)</li>
+      </ul>
     </ul>
   </li>
 </ul>
