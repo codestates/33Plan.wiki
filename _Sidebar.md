@@ -9,7 +9,3 @@
   - [API Documents](https://github.com/codestates/33Plan/wiki/API-Documents)
   - [FlowChart](https://github.com/codestates/33Plan/wiki/Flow-Chart)
   - [Architecture](https://github.com/codestates/33Plan/wiki/Architecture-Diagram)
-- 미완성
-  - [Prototype]() 
-  - [Final App View]()
-  - [기술 레퍼런스]()
